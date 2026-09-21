@@ -16,7 +16,7 @@ This module allows you to define puzzles which lock interacting with actors, ite
 game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: user.id })
 ```
 
-![puzzle config](https://raw.githubusercontent.com/CodaBool/terminal/main/img/puzzle_config.webp)
+![puzzle config](https://raw.githubusercontent.com/CodaBool/terminal-foss/main/marketing/puzzle_config.webp)
 
 3. You must now provide a way for the player to open the puzzle. The best way to do this is create a separate page which has a UUID link to the puzzle locked page. Here is an example format for how you can create UUID links in a page:
 
@@ -24,11 +24,11 @@ game.socket.emit('module.terminal', { action: "puzzle", uuid: object.uuid, uid: 
 ```javascript
 @UUID[YOUR_PAGE_UUID_GOES_HERE]{placeholder text}
 ```
-![uuid creation](https://raw.githubusercontent.com/CodaBool/terminal/main/img/link.webp)
+![uuid creation](https://raw.githubusercontent.com/CodaBool/terminal-foss/main/marketing/link.webp)
 
 4. Finally you must set the puzzle locked page to ownership of "limited" for all players ("None" should work as well, but conflicts with encrypted pages, so not recommended)
 
-![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/perm.webp)
+![permission](https://raw.githubusercontent.com/CodaBool/terminal-foss/main/marketing/perm.webp)
 
 
 5. That's it, now when a player clicks on the UUID link they will see the puzzle. If it gets unlocked, then the buttons in the Terminal get regenerated. At that point the new page will be represented as a new button (if you have several buttons for the Terminal it may not be immediately obvious to the person viewing the Terminal that a new button has shown up. You as the GM may need to hint to them that a new button has appeared).
@@ -45,7 +45,7 @@ Its possible to have a puzzle lock before Terminal can be opened. Keep in mind t
 3. Add a new action to the triggers tab of the tile config of "Run Macro". Set its only argument to the Tile UUID that has a Terminal configured.
 
 > Don't just copy what I have here for the args. Use your own Tile UUID!
-![permission](https://raw.githubusercontent.com/CodaBool/terminal/main/img/trigger_2024.webp)
+![permission](https://raw.githubusercontent.com/CodaBool/terminal-foss/main/marketing/trigger_2024.webp)
 
 
 4. Have any player click on the tile
